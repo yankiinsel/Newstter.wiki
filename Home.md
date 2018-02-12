@@ -7,9 +7,23 @@ The twitter app: https://apps.twitter.com/app/14796673
 
 Available places that has trending topics: https://api.twitter.com/1.1/trends/available.json
 - Returns woeid
+- Example Response:
+	{
+		"name": "Calgary",
+		"placeType": {
+			"code": 7,
+			"name": "Town"
+		},
+		"url": "http:\/\/where.yahooapis.com\/v1\/place\/8775",
+		"parentid": 23424775,
+		"country": "Canada",
+		"woeid": 8775,
+		"countryCode": "CA"
+	},
 
 Trending topics of a place (eg.): https://api.twitter.com/1.1/trends/place.json?id=1
 - Uses woeid
+- Example Response:
 
 	{
 				"name": "#GlobalFoL18",

@@ -2,7 +2,7 @@ Welcome to the yanki-swe573 wiki!
 
 Here you will find the useful links and documents
 
-the twitter app: https://apps.twitter.com/app/14796673
+The twitter app: https://apps.twitter.com/app/14796673
 - Keys
 
 Available places that has trending topics: https://api.twitter.com/1.1/trends/available.json

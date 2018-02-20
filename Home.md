@@ -41,3 +41,7 @@ Trending topics of a place (eg.): https://api.twitter.com/1.1/trends/place.json?
 				"query": "%23UKPunDay",
 				"tweet_volume": 21755
 			},
+         }
+
+Bing search news api:
+https://azure.microsoft.com/en-us/services/cognitive-services/bing-news-search-api/

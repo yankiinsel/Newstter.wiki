@@ -1,6 +1,6 @@
 # Scenario 1
 
-## Reading news that are based on trending topics on Twitter
+## Reading news that are based on Twitter trending topics
 
 1. Kazım Kardelen chooses Turkey from the world map / country list.
 2. Kazım scrolls down the thumbnails and short description of the news that are related to the topics that are trending in Turkey.

@@ -41,8 +41,8 @@ This project is critically dependent on Twitter API, as it is built on it. Other
 ## 3.1 Functional Requirements
 
 ### 3.1.1 Introduction
-It should be able to complete each task step by step according to the users manuel navigation:
-* Show trending topics according according to the region selected
+It should be able to complete each task - step by step - according to the users manuel navigation:
+* Show trending topics according to the region selected
 * Show available news related to the chosen topic upon click
 * Show news source page upon click on the news thumbnail.
 

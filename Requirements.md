@@ -1,5 +1,7 @@
 # SOFTWARE REQUIREMENT SPECIFICATION
 
+***
+
 # 1. INTRODUCTION
 This is an automatised newsfeed combining both social media and other media agents, by searching trending twitter topics on the web for any news.
 

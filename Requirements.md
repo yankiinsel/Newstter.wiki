@@ -12,6 +12,8 @@ This is available worldwide, for all genders and ages. It is possible to search 
 ## 1.3 Definitions, Acronyms, and Abbreviations
 API: Application Programming Interface
 
+***
+
 # 2. THE GENERAL DESCRIPTION
 
 ## 2.1 Product Perspective
@@ -29,6 +31,8 @@ This website is for all ages and genders anywhere on the world. Some limitations
 
 ## 2.4 Assumptions and Dependencies
 This project is critically dependent on Twitter API, as it is built on it. Other services and APIs that are part of the project are replaceable. However, the performance might be affected due to using a service that is experiencing a temporary problem.
+
+***
 
 # 3. THE SPECIFIC REQUIREMENTS
 
@@ -83,5 +87,7 @@ Where some old browser versions not supporting some new design features, there s
 
 ### 3.3.2 Hardware Limitations
 Readers should be able to read news from their browsers on their pcs, smart phones and tablets. Website should be available for all screen sizes.
+
+***
 
 # 4. APPENDIX A

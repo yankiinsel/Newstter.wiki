@@ -19,5 +19,7 @@ Use Case scenarios are written. Mockups are designed
 ***
 
 ### Week 5: (6-13 March 18')
-Project Plan is finished. Additional backend research done (Node.JS tutorial)
+Project Plan is finished. Additional backend research done (NodeJS tutorial)
+
+***
 

@@ -42,15 +42,15 @@ This project is critically dependent on Twitter API, as it is built on it. Other
 
 ### 3.1.1 Introduction
 It should be able to complete each task - step by step - according to the users manuel navigation:
-3.1.1.1 Show trending topics according to the region selected
-3.1.1.2 Show available news related to the chosen topic upon click
-3.1.1.3 Show news source page upon click on the news thumbnail.
+####3.1.1.1 Show trending topics according to the region selected
+####3.1.1.2 Show available news related to the chosen topic upon click
+####3.1.1.3 Show news source page upon click on the news thumbnail.
 
 ### 3.1.2 DFD
-3.1.2.1 Trending Topics and locations are available via Twitter Api.
-3.1.2.2 The news web search api is triggered using the selected topic as the input.
-3.1.2.3 The output is the news sources with descriptions.
-3.1.2.4 It is possible to navigate to the original source page by clicking on the news.
+####3.1.2.1 Trending Topics and locations are available via Twitter Api.
+####3.1.2.2 The news web search api is triggered using the selected topic as the input.
+####3.1.2.3 The output is the news sources with descriptions.
+####3.1.2.4 It is possible to navigate to the original source page by clicking on the news.
 
 ### 3.1.3 Inputs
 3.1.3.1 Users will only select the region (local or international) in order to see news topics.

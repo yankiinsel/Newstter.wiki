@@ -51,19 +51,19 @@ It should be able to complete each task - step by step - according to the users 
 
 
 ### 3.1.2 DFD
-### 3.1.2.1 Trending Topics and locations are available via Twitter Api.
-### 3.1.2.2 The news web search api is triggered using the selected topic as the input.
-### 3.1.2.3 The output is the news sources with descriptions.
-### 3.1.2.4 It is possible to navigate to the original source page by clicking on the news.
+* 3.1.2.1 Trending Topics and locations are available via Twitter Api.
+* 3.1.2.2 The news web search api is triggered using the selected topic as the input.
+* 3.1.2.3 The output is the news sources with descriptions.
+* 3.1.2.4 It is possible to navigate to the original source page by clicking on the news.
 
 ### 3.1.3 Inputs
-### 3.1.3.1 Users will only select the region (local or international) in order to see news topics.
-### 3.1.3.2 Users shall select a topic to see the related news to that topic and then select the news source in order to view it.
+* 3.1.3.1 Users will only select the region (local or international) in order to see news topics.
+* 3.1.3.2 Users shall select a topic to see the related news to that topic and then select the news source in order to view it.
 
 ### 3.1.4 Outputs
-### 3.1.4.1 The trending topics will appear once the region is set.
-### 3.1.4.2 Once clicked the available news sources is presented. 
-### 3.1.4.3 Finally the specific news page will be the output.
+* 3.1.4.1 The trending topics will appear once the region is set.
+* 3.1.4.2 Once clicked the available news sources is presented. 
+* 3.1.4.3 Finally the specific news page will be the output.
 
 ### 3.1.5 Security Considerations
 Users should be able to register and subscribe securely.

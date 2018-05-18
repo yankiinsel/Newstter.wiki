@@ -40,20 +40,20 @@ This project is critically dependent on Twitter API, as it is built on it. Other
 
 ## 3.1 Functional Requirements
 
-# 3.1.1 Map
+### 3.1.1 Map
 * 3.1.1.1 The system shall display an interactive world map upon website load.
 * 3.1.1.2 The user shall be able to click on any country.
 * 3.1.1.3 The user shall be able to zoom in, zoom out on the map on demand.
 * 3.1.1.4 The map shall zoom in and display the selected country.
 
-# 3.1.2 Topics
+### 3.1.2 Topics
 * 3.1.2.1 The system shall find and display the trending topics worldwide upon website load.
 * 3.1.2.2 The system shall find and display the trending topics for the selected country.
 * 3.1.2.3 The user shall be able to differentiate between high and low volume topics.
 * 3.1.2.4 The user shall be able to select a topic in order to see the related news to that topic.
 * 3.1.3.5 The system shall display a message if topics cannot be shown.
 
-# 3.1.3 News
+### 3.1.3 News
 * 3.1.3.1 The system shall search for and display the news as a list related to the selected topic.
 * 3.1.3.2 A news item shall contain a title, description and an optional thumbnail image.
 * 3.1.3.3 The user shall be able to click on a news item in order to view the selected news' source page.

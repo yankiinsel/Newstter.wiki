@@ -48,56 +48,41 @@ This project is critically dependent on Twitter API, as it is built on it. Other
 
 # 3.1.2 Topics
 * 3.1.2.1 The system shall find and display the trending topics worldwide upon website load.
-* 3.1.2.2 The system shall find and display the trending topics on the selected country
+* 3.1.2.2 The system shall find and display the trending topics for the selected country.
+* 3.1.2.3 The user shall be able to differentiate between high and low volume topics.
+* 3.1.2.4 The user shall be able to select a topic in order to see the related news to that topic.
+* 3.1.3.5 The system shall display a message if topics cannot be shown.
 
+# 3.1.3 News
+* 3.1.3.1 The system shall search for and display the news as a list related to the selected topic.
+* 3.1.3.2 A news item shall contain a title, description and an optional thumbnail image.
+* 3.1.3.3 The user shall be able to click on a news item in order to view the selected news' source page.
+* 3.1.3.4 The system shall display a message if no news can be found.
 
-### 3.1.1 Introduction
-The system shall be able to complete each task - step by step - according to the users manual navigation:
-* 3.1.1.1 The system shall list trending topics according to the region selected by the user.
-* 3.1.1.2 The system shall list available news related to the chosen topic upon click
-* 3.1.1.3 The system shall show news source page upon click on the news' title.
+## 3.2 Non Functional Requirements
 
-
-### 3.1.2 Data Flow
-* 3.1.2.1 Trending Topics and locations are available via Twitter Api.
-* 3.1.2.2 The news web search api shall be triggered using the selected topic as the input.
-* 3.1.2.3 The output is the news sources with descriptions.
-* 3.1.2.4 It is possible to navigate to the original source page by clicking on the news.
-
-### 3.1.3 Inputs
-* 3.1.3.1 User shall be able to select the region (local or international) in order to see trending topics.
-* 3.1.3.2 User shall be able to select a topic to see the related news to that topic
-* 3.1.3.3 User shall be able to select the news title in order to view the news source.
-
-### 3.1.4 Outputs
-* 3.1.4.1 The trending topics shall appear once the region is set, if the country is available.
-* 3.1.4.2 Once clicked the available news sources shall be presented. 
-* 3.1.4.3 The specific news page will be the output.
-
-### 3.1.5 Security Considerations
+### 3.2.1 Security Considerations
 Users should be able to register and subscribe securely.
 
-### 3.1.6 Error Recovery :
-* 3.1.6.1 Users shall be able to return to the home page by hitting refresh button of the browser.
-* 3.1.6.2 The system shall display "No news found" message without stopping working, if no news can be found.
-* 3.1.6.3 The system shall display "Rate Limit exceeded" message, if the Twitter request limit is exceeded.
+### 3.2.2 Error Recovery :
+* 3.2.2.1 Users shall be able to return to the home page by hitting refresh button of the browser.
+* 3.2.2.2 The system shall display "No news found" message without stopping working, if no news can be found.
+* 3.2.2.3 The system shall display "Rate Limit exceeded" message, if the Twitter request limit is exceeded.
 
-### 3.1.7 Response Time Consideration
+### 3.2.3 Response Time Consideration
 As response time is also related to the network speed, it shall be minimized by limiting incoming data size. Acceptable upper limit is 5seconds for a user with an average-slow internet in order to keep the readers interests alive.
 
-### 3.1.8 Estimated volume of transactions
+### 3.2.4 Estimated volume of transactions
 It is expected to receive 100clicks per day as it is launched. Server capacity shall be improved based on customer retention rate.
 
-### 3.1.9 Any assumptions made
+### 3.2.5 Any assumptions made
 It is assumed that the Twitter API will always remain functioning
 
-### 3.1.10 Retention Period
+### 3.2.6 Retention Period
 Users are expected to return daily.
 
-## 3.3 Design Constraints
-
-### 3.3.1 Standards Compliance
+### 3.2.7 Standards Compliance
 Where some old browser versions not supporting some new design features, there shall be a fallback version. 
 
-### 3.3.2 Hardware Limitations
+### 3.2.8 Hardware Limitations
 Users shall be able to read news from their browsers on their computers, smart phones and tablets. Website should be available for all screen sizes.

@@ -1,5 +1,6 @@
 ![Home Page](https://github.com/yankiinsel/yanki-swe573/blob/master/assets/mockup%201.png)
 ![Topics Page](https://github.com/yankiinsel/yanki-swe573/blob/master/assets/mockup%203.png)
 ![News Page](https://github.com/yankiinsel/yanki-swe573/blob/master/assets/mockup%202.png)
-![Class Diagram](https://github.com/yankiinsel/yanki-swe573/blob/master/assets/class_diagram.png)
-![Sequence Diagram](https://github.com/yankiinsel/yanki-swe573/blob/master/assets/sequence_diagram.png)
+![Class Diagram](https://github.com/yankiinsel/yanki-swe573/blob/master/assets/class.png)
+![Sequence Diagram](https://github.com/yankiinsel/yanki-swe573/blob/master/assets/sequence1.png)
+![Sequence Diagram](https://github.com/yankiinsel/yanki-swe573/blob/master/assets/sequence2.png)

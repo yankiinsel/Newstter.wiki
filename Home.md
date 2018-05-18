@@ -1,1 +1,1 @@
-Welcome to TwitterNews wiki!
+Welcome to Newster wiki!
